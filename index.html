@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Task Manager | Level 3 Project</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <a href="#" class="logo">TaskMate</a>
+    <nav><a href="#tasks">My Tasks</a><a href="#about">About</a></nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <p>Level 3 holiday practice project</p>
+        <h1>Plan your day. Finish your tasks.</h1>
+        <p>A simple task manager that helps students organise schoolwork, personal goals and holiday activities.</p>
+        <a href="#tasks" class="button">Start managing tasks</a>
+      </div>
+      <div class="progress">
+        <h2>Your progress</h2>
+        <strong id="percent">0%</strong>
+        <progress id="bar" max="100" value="0"></progress>
+        <p id="summary">0 of 0 tasks completed</p>
+      </div>
+    </section>
+
+    <section id="tasks">
+      <h2>My task list</h2>
+      <p id="count">0 tasks</p>
+      <form id="form">
+        <input id="text" placeholder="Task description" aria-label="Task description" required>
+        <select id="category" aria-label="Category">
+          <option>School</option><option>Personal</option><option>Holiday</option>
+        </select>
+        <button>Add task</button>
+      </form>
+      <div class="filters">
+        <button data-filter="all" class="active">All</button>
+        <button data-filter="pending">Pending</button>
+        <button data-filter="completed">Completed</button>
+        <button id="clear">Clear completed</button>
+      </div>
+      <ul id="list"></ul>
+    </section>
+
+    <section id="about">
+      <h2>Small steps make progress.</h2>
+      <p>Break large activities into smaller tasks, set realistic goals and review your progress every day.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>TaskMate, a Level 3 holiday project</p>
+    <p>Built with HTML, CSS and JavaScript</p>
+    <p>&copy; 2026 TaskMate. Anwar Mohamed's portfolio.</p>
+  </footer>
+</body>
+</html>
